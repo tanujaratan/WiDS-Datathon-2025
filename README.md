@@ -1,12 +1,28 @@
 
 # WiDS Datathon 2025 — ADHD and Biological Sex Prediction
 
-## Achievements
 
-- Global Rank 6 — WiDS Datathon 2025
-- First Place Among Student Teams
-- Team: KLE_DataStormers
-- Institution: KLE Technological University, India
+## Achievements — WiDS Datathon 2025
+
+- **Global Rank 6**
+- **First Place Among Student Teams**
+- **Team:** KLE_DataStormers
+- **Institution:** KLE Technological University, India
+
+### Competition Leaderboard Performance
+
+| Metric | Public Leaderboard | Private Leaderboard |
+|---|---:|---:|
+| Competition Score | 0.76033 | 0.81245 |
+| Global Rank | 156 | 6 |
+
+The final submission combined XGBoost-based ADHD prediction
+with LightGBM ensemble-based biological sex prediction,
+achieving Global Rank 6 and first place among student teams
+in the WiDS Datathon 2025.
+
+The improvement from the public to the private leaderboard
+demonstrates strong performance on unseen evaluation data.
 
 ## Project Overview
 
